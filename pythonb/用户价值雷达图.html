@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Awesome-pyecharts</title>
+                <script type="text/javascript" src="https://assets.pyecharts.org/assets/v6/echarts.min.js"></script>
+
+    
+</head>
+<body >
+    <div id="302a8d3b29964626a4a500faad1e326e" class="chart-container" style="width:900px; height:500px; "></div>
+    <script>
+        var chart_302a8d3b29964626a4a500faad1e326e = echarts.init(
+            document.getElementById('302a8d3b29964626a4a500faad1e326e'), 'white', {renderer: 'canvas', locale: 'ZH'});
+        var option_302a8d3b29964626a4a500faad1e326e = {
+    "animation": true,
+    "animationThreshold": 2000,
+    "animationDuration": 1000,
+    "animationEasing": "cubicOut",
+    "animationDelay": 0,
+    "animationDurationUpdate": 300,
+    "animationEasingUpdate": "cubicOut",
+    "animationDelayUpdate": 0,
+    "aria": {
+        "enabled": false
+    },
+    "series": [
+        {
+            "type": "radar",
+            "name": "\u65e0\u4ef7\u503c\u7528\u6237",
+            "data": [
+                [
+                    77,
+                    259,
+                    3
+                ]
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2,
+            "itemStyle": {
+                "normal": {
+                    "color": "red"
+                }
+            },
+            "lineStyle": {
+                "show": false,
+                "width": 2,
+                "type": "solid",
+                "color": "red"
+            },
+            "areaStyle": {
+                "opacity": 0.3,
+                "color": "red"
+            }
+        },
+        {
+            "type": "radar",
+            "name": "\u6709\u4ef7\u503c\u7528\u6237",
+            "data": [
+                [
+                    257,
+                    1190,
+                    14
+                ]
+            ],
+            "label": {
+                "show": true,
+                "margin": 8,
+                "richInheritPlainLabel": true,
+                "valueAnimation": false
+            },
+            "selectedMode": false,
+            "zlevel": 0,
+            "z": 2,
+            "itemStyle": {
+                "normal": {
+                    "color": "blue"
+                }
+            },
+            "lineStyle": {
+                "show": false,
+                "width": 2,
+                "type": "solid",
+                "color": "blue"
+            },
+            "areaStyle": {
+                "opacity": 0.3,
+                "color": "blue"
+            }
+        }
+    ],
+    "legend": [
+        {
+            "data": [
+                "\u65e0\u4ef7\u503c\u7528\u6237",
+                "\u6709\u4ef7\u503c\u7528\u6237"
+            ],
+            "selected": {}
+        }
+    ],
+    "tooltip": {
+        "show": true,
+        "trigger": "item",
+        "triggerOn": "mousemove|click",
+        "axisPointer": {
+            "type": "line"
+        },
+        "showContent": true,
+        "alwaysShowContent": false,
+        "showDelay": 0,
+        "hideDelay": 100,
+        "enterable": false,
+        "confine": false,
+        "appendToBody": false,
+        "transitionDuration": 0.4,
+        "displayTransition": true,
+        "textStyle": {
+            "fontSize": 14,
+            "richInheritPlainLabel": true
+        },
+        "borderWidth": 0,
+        "padding": 5,
+        "order": "seriesAsc"
+    },
+    "radar": [
+        {
+            "indicator": [
+                {
+                    "name": "\u767b\u9646\u6b21\u6570",
+                    "max": 300
+                },
+                {
+                    "name": "\u7ecf\u9a8c\u503c",
+                    "max": 1200
+                },
+                {
+                    "name": "\u8ba2\u5355\u6570",
+                    "max": 20
+                }
+            ],
+            "startAngle": 90,
+            "name": {
+                "textStyle": {
+                    "richInheritPlainLabel": true
+                }
+            },
+            "splitLine": {
+                "show": true,
+                "lineStyle": {
+                    "show": false
+                }
+            },
+            "splitArea": {
+                "show": true,
+                "areaStyle": {
+                    "opacity": 0.5
+                }
+            },
+            "axisLine": {
+                "show": true,
+                "onZero": true,
+                "onZeroAxisIndex": 0
+            }
+        }
+    ]
+};
+        chart_302a8d3b29964626a4a500faad1e326e.setOption(option_302a8d3b29964626a4a500faad1e326e);
+    </script>
+</body>
+</html>

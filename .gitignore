@@ -1,0 +1,55 @@
+# ---- 个人数据文件（不纳入版本库）----
+*.xlsx
+*.xls
+*.csv
+*.db
+*.sqlite
+工资明细/
+个人信息*
+订单数据*
+学生成绩表*
+职位信息*
+
+# ---- 构建与打包产物 ----
+build/
+dist/
+*.exe
+*.pkg
+*.pyz
+*.pyc
+
+# ---- Python 缓存 ----
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.venv/
+
+# ---- IDE ----
+.idea/
+.vscode/
+
+# ---- 体积较大的素材 ----
+pic/
+图片/
+视频/
+音乐/
+data/
+道诡异仙/
+龙族*/
+
+# ---- 笔记与新闻文本 ----
+*.txt
+
+# ---- 非代码的网页作品与素材 ----
+pythonb/生日祝福/
+*.mp3
+
+# ---- 含账号凭据的脚本 ----
+pythona/b.py
+pythona/m.py
+
+# ---- 其他 ----
+*.log
+*.bak
+.env
