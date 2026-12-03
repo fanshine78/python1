@@ -45,9 +45,8 @@ data/
 pythonb/生日祝福/
 *.mp3
 
-# ---- 含账号凭据的脚本 ----
-pythona/b.py
-pythona/m.py
+# ---- 本地私有配置（含凭据）----
+secret_config.py
 
 # ---- 其他 ----
 *.log
